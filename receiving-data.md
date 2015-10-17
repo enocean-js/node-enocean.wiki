@@ -1,0 +1,1 @@
+you receive telegrams by listening for the "data" event. The enocean protocol is designed, in a way that prevents you from knowing what exact type of package you are looking at. What you can see is the the general packet type (0x01 in case of a radio telegram) and the ORG. there a in principle 3 ORGs: 1-Byte (1BS or RPS), 4-Byte(4BS) or variable length communication.    
