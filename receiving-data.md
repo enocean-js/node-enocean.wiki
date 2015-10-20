@@ -4,7 +4,7 @@ you receive telegrams by listening for the "data" event. The enocean protocol is
 
 ## RORG
 
-From any random telegram you can see the see the RORG (Radio ORGanization Number). The first 3 are the most common.
+From any random telegram you can see the RORG (Radio ORGanization Number). The first 3 are the most common.
 
 Telegram | RORG | ORG|Descritption
 ---------|------|----|------------
