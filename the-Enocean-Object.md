@@ -1,8 +1,8 @@
 # the Enocean Objects Interface
 
-* [Properties](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#properties)
-   * [base](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#base)
-   * [configFilePath](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#configfilepath)
+* [Properties](#properties)
+   * [base](#base)
+   * [configFilePath](#configfilepath)
    * [eepDesc](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#eepdesc)
    * [eepResolvers](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#eepresolvers)
    * [emitters](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#emitters)
