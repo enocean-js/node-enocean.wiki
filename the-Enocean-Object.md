@@ -30,7 +30,7 @@
     * [startLearning](#startlearning)
     * [stopForgetting](#stopforgetting)
     * [stopLearning](#stoplearning)
-* emitted Events
+* [emitted Events](#emitted-events)
     * [unknown-data](#unknown-data)
     * [known-data](#known-data)
     * [learn-mode-start](#learn-mode-start)
