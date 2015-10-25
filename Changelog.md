@@ -1,3 +1,13 @@
+### changelog 1.0.0
+
+* include tests for all supported eeps
+* add automatic sensor classification
+* handle unknown eeps
+* changed event names from "learn" to "learned" and "forget" to "forgotten"
+* add callback to the .close method
+* lots of new test
+* and even more bugfixes
+
 ### changelog 0.7.7
 
 * integrated mocha testing
