@@ -1,4 +1,4 @@
-# the Enocean Objects Interface
+# Interface
 
 * [Properties](#properties)
    * [base](#base)
