@@ -238,8 +238,46 @@ stopLearning||
 ### stopForgetting
 ### stopLearning
 
+## emitted Events
+
+|name|descrption|
+|----|----------|
+
+|all-sensors||
+|base||
+|forget-error||
+|forget-mode-start||
+|forget-mode-stop||
+|forgotten||
+|known-data||
+|learn-error||
+|learn-mode-start||
+|learn-mode-stop||
+|learned||
+|ready||
+|response||
+|sensor-info||
+|sent||
+|sent-error||
+|unknown-data||
+|unknown-teach-in||
 
 
-
-
-## Events
+### all-sensors
+### base
+### forget-error
+### forget-mode-start
+### forget-mode-stop
+### forgotten
+### known-data
+### learn-error
+### learn-mode-start
+### learn-mode-stop
+### learned
+### ready
+### response
+### sensor-info
+### sent
+### sent-error
+### unknown-data
+### unknown-teach-in
