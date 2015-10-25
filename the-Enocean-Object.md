@@ -207,33 +207,91 @@ default is 60s
 
 |name|description|
 |----|-----------|
-|close||
-|crc||
-|emit||
-|forget||
-|getBase||
-|getData||
-|getSensors||
-|info||
-|learn||
-|listen||
-|on||
-|pad||
-|receive||
-|register||
-|send||
-|startForgetting||
-|startLearning||
-|stopForgetting||
-|stopLearning||
+|close|closes the serialport|
+|crc|helper function to calculate crc8 checksum|
+|emit|raises an event on this object|
+|forget|delete a sensor|
+|getBase|gets the base address of the attached device|
+|getData|decode data from a telegram into human readable form|
+|getSensors|list all known sensors|
+|info|git info for one specific sensor|
+|learn|add/save a sensor|
+|listen|start listening on a serial port|
+|on|listen for events|
+|pad|helper function to add leading zeros|
+|receive|fake receiving telegrams(used for testing)|
+|register|register an event emitter that we can listen to, to receive event commands|
+|send|send data to the enocean bus|
+|startForgetting|start the forget mode|
+|startLearning|start the learn mode|
+|stopForgetting|stop the forget mode|
+|stopLearning|stop the learn mode|
 
 
 ### close
+call close with an optional callback, to close the connection to the serial port.
+useful when writing a CLI.
+
 ### crc
+
+CRC8 checksum calculation. see file
+
+#### Parameters
+
+|name|description|
+|----|-----------|
+|buffer| a Buffer that holds the bytes you want to calculate the checksum for|
+
+returns a single Byte
+
 ### emit
+you may emit the events listed under [received Events](#received-events)
+
 ### forget
+
+deletes a sensor from the sensor file
+
+|name|description|
+|----|-----------|
+|id| id of the sensor you want to delete|
+
+emits the [forgotten](#forgotten) event when succesfull. otherwise emits [forget-error](#forget-error)
+also always emits [learn-mode-stop](#learn-mode-stop) (I'm looking into only emitteng it when learn mode was started)
+
 ### getBase
+
+gets the base address from the attached device. 
+The received base address is automatically saved to the config file.
+This function is automatically called when the base address is not know (ie base="00000000")
+this works by sending a common command to the serial port. the telegram send is:
+
+    5500010005700838
+
+you will get back a RESPONSE package which tells you the base address.
+after `getBase()` three events are fired:
+* [ready](#ready)
+* [base](#base-event)
+* [response](#resonse)
+
 ### getData
+
+decodes telegrams based on their eep
+
+####Parameters
+
+|name|description|
+|----|-----------|
+|eep| the enocean equipment protocol(EEP) identifier|
+|data| the data bytes of the telegram|
+
+#### eep
+one of the supported EEPs.
+
+#### data
+
+#### returns
+
+
 ### getSensors
 ### info
 ### learn
@@ -273,7 +331,7 @@ default is 60s
 
 
 ### all-sensors
-### base
+### base event
 ### forget-error
 ### forget-mode-start
 ### forget-mode-stop
