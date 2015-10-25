@@ -195,27 +195,27 @@ default is 60s
 
 ## Methods
 
-|name|descriptio|
+|name|description|
+|----|-----------|
 |close||
-crc||
-emit||
-forget||
-getBase||
-getData||
-getSensors||
-info||
-learn||
-listen||
-on||
-pad||
-receive||
-register||
-send||
-startForgetting||
-startLearning||
-stopForgetting||
-stopLearning||
-
+|crc||
+|emit||
+|forget||
+|getBase||
+|getData||
+|getSensors||
+|info||
+|learn||
+|listen||
+|on||
+|pad||
+|receive||
+|register||
+|send||
+|startForgetting||
+|startLearning||
+|stopForgetting||
+|stopLearning||
 
 
 ### close
@@ -242,7 +242,6 @@ stopLearning||
 
 |name|descrption|
 |----|----------|
-
 |all-sensors||
 |base||
 |forget-error||
