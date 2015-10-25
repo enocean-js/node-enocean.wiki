@@ -271,7 +271,7 @@ you will get back a RESPONSE package which tells you the base address.
 after `getBase()` three events are fired:
 * [ready](#ready)
 * [base](#base-event)
-* [response](#resonse)
+* [response](#response)
 
 ### getData
 
