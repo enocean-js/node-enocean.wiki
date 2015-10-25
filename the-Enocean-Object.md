@@ -30,6 +30,7 @@
     * [startLearning](#startlearning)
     * [stopForgetting](#stopforgetting)
     * [stopLearning](#stoplearning)
+
 ## Properties
 
 |name|type|description|
