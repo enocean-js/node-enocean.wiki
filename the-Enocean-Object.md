@@ -49,6 +49,16 @@
     * [sent-error](#sent-error)
     * [unknown-data](#unknown-data)
     * [unknown-teach-in](#unknown-teach-in)
+* [received Events](#received-events)
+    * [forget](#forget)
+    * [get-all-sensors](#get-all-sensors)
+    * [get-sensor-info](#get-sensor-info)
+    * [learn](#learn)
+    * [send](#send)
+    * [start-forgetting](#start-forgetting)
+    * [start-learning](#start-learning)
+    * [stop-forgetting](#stop-forgetting)
+    * [stop-learning](#stop-learning)
 
 ## Properties
 
@@ -280,3 +290,27 @@ default is 60s
 ### sent-error
 ### unknown-data
 ### unknown-teach-in
+
+## received Events
+
+|name|description|
+|----|-----------|
+|forget||
+|get-all-sensors||
+|get-sensor-info||
+|learn||
+|send||
+|start-forgetting||
+|start-learning||
+|stop-forgetting||
+|stop-learning||
+
+### forget
+### get-all-sensors
+### get-sensor-info
+### learn
+### send
+### start-forgetting
+### start-learning
+### stop-forgetting
+### stop-learning
