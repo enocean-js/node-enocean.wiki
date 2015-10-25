@@ -152,7 +152,7 @@ You can just push the socket.io object to this array, and all the events are aut
     var app = express();
     var http = require('http').Server(app);
     var io = require('socket.io')(http);
-    var enocean = require('../node-enocean')()
+    var enocean = require('node-enocean')()
 
     enocean.listen("/dev/ttyUSB0")
 
