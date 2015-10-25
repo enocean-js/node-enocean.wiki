@@ -30,6 +30,25 @@
     * [startLearning](#startlearning)
     * [stopForgetting](#stopforgetting)
     * [stopLearning](#stoplearning)
+* emitted Events
+    * [unknown-data](#unknown-data)
+    * [known-data](#known-data)
+    * [learn-mode-start](#learn-mode-start)
+    * [learn-mode-stop](#learn-mode-stop)
+    * [unknown-teach-in](#unknown-teach-in)
+    * [forget-mode-start](#forget-mode-start)
+    * [forget-mode-stop](#forget-mode-stop)
+    * [learned](#learned)
+    * [learn-error](#learn-error)
+    * [forgotten](#forgotten)
+    * [forget-error](#forget-error)
+    * [ready](#ready)
+    * [base](#base)
+    * [response](#response)
+    * [sent](#sent)
+    * [sent-error](#sent-error)
+    * [all-sensors](#all-sensors)
+    * [sensor-info](#sensor-info)
 
 ## Properties
 
