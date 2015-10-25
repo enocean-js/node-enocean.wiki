@@ -11,7 +11,25 @@
    * [sensorFilePath](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#sensorfilepath)
    * [timeout](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#timeout)
 * [Methods](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#methods)
-
+    * [close](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#close)
+    * [crc](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#crc)
+    * [emit](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#emit)
+    * [forget](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [getBase](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [getData](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [getSensors](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [info](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [learn](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [listen](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [on](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [pad](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [receive](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [register](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [send](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [startForgetting](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [startLearning](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [stopForgetting](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
+    * [stopLearning](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#)
 ## Properties
 
 |name|type|description|
