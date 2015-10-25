@@ -1,5 +1,17 @@
 # the Enocean Objects Interface
 
+* [Properties](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#properties)
+   * [base](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#base)
+   * [configFilePath](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#configfilepath)
+   * [eepDesc](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#eepdesc)
+   * [eepResolvers](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#eepresolvers)
+   * [emitters](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#emitters)
+   * [forgetMode](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#forgetmode)
+   * [learnMode](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#learnmode)
+   * [sensorFilePath](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#sensorfilepath)
+   * [timeout](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#timeout)
+* [Methods](https://github.com/Holger-Will/node-enocean/wiki/the-Enocean-Object#methods)
+
 ## Properties
 
 |name|type|description|
@@ -192,4 +204,4 @@ stopLearning||
 
 
 
-## events
+## Events
