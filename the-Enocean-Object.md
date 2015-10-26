@@ -275,7 +275,8 @@ after `getBase()` three events are fired:
 
 ### getData
 
-decodes telegrams based on their eep
+decodes a telegrams based on its eep. `getData()` works, by passing the "data" to all [resolvers](#eepresolvers) until one of the resolvers returns something other than `null`.
+If no resolver exist for a given eep, an unknown value will be returned.
 
 ####Parameters
 
@@ -288,18 +289,78 @@ decodes telegrams based on their eep
 one of the supported EEPs.
 
 #### data
+the data bytes of a telegram as a hex string. 1BS and RPS are 1 Byte so "00" to "ff" and 4BS are 4 Byte, so the string is 8 characters long (from "00000000" to "ffffffff") the Bytes are counted from right to left (-> 33221100).
 
 #### returns
+getData returns an array of values. Values are always object with 3 prperties: 
 
+    [{
+        type : "Temperature",
+        unit : "°C",
+        value: -5
+    }]
 
 ### getSensors
+returns an array of all known Sensors.
+
 ### info
+|name|description|
+|----|-----------|
+|id| the id of the sensor you want info of|
+returns one single Sensor
+
 ### learn
+|name|description|
+|----|-----------|
+|sensor|a json reprensentation of a sensor|
+
+with this function you can manually teach in sensors, as well as edit and save existing sensors.
+a sensor should have at least the following fields
+
+    {
+        id: "00112233",
+        eep: "00-00-00",
+        manufacturer: "foo",
+        title: "title",
+        desc: "description",
+        eepFunc: "",
+        eepType: ""
+    }
+
+the values for eepFunc and eepType can be retrieved from [eepDesc](#eepdesc) for all legal eeps.
+You can also override this and attach any info you might want. For Example by default, the latest telegram of any known sensor is saved to its object.
+
 ### listen
+
+|name|description|
+|----|-----------|
+|port|serial port|
+
+opens a serial port and listens to all incoming traffic. On Linux you typically pass somthing like `/dev/ttyUSB0`. For a EnOcean Pi you pass `/dev/ttyAMA0` and on Windows its somthing like `COM1`...
+
+fires the [ready event](#ready) when everything is set up and working.
+
 ### on
+
+inherited from EventEmitter. your can listen for [events](#incoming-events) here
+
 ### pad
+
+|name|description|
+|----|-----------|
+|num|the value you want padded|
+|size|the length you want the value to be padded to|
+
+helper function used to fill a string representation of a value with leading zeros
+
 ### receive
+
+used to simulate recieving telegrams... used for testing
+
 ### register
+
+register an event listener here...
+
 ### send
 ### startForgetting
 ### startLearning
