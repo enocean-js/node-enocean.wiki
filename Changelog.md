@@ -1,3 +1,14 @@
+### changelog 1.4.0
+
+* added support for VLD Telegrams
+* added Universal TeachIn procedure (UTE)
+* implemented d2-32-02
+* implemented a5-12-01
+* moved to node-serialport 3.x.x
+* fixed some Bugs
+* added more tests
+
+
 ### changelog 1.0.0
 
 * include tests for all supported eeps
