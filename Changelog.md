@@ -1,3 +1,13 @@
+### changelog 2.0.0
+
+* split the known sensor file and last value store
+* use levelDB as last value store
+* add parsing of the optionalData part of a telegram
+* include RSSI, Destination adress, subTelNum...
+* new API getLastValues for getting a sensors last Value.
+
+
+
 ### changelog 1.4.0
 
 * added support for VLD Telegrams
