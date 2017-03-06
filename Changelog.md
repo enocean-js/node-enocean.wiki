@@ -4,7 +4,7 @@
 * use levelDB as last value store
 * add parsing of the optionalData part of a telegram
 * include RSSI, Destination adress, subTelNum...
-* new API getLastValues for getting a sensors last Value.
+* new API getLastValues for getting a sensors last value.
 
 
 
